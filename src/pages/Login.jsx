@@ -45,11 +45,11 @@ const Login = () => {
     <div className='h-screen w-full'>
         <div className='h-full w-full bg-neutral-800'>
             <div className='h-full w-full flex justify-center items-center'>
-                <div className='w-[350px] h-auto bg-neutral-100 shadow-lg rounded p-5'>
-                    <div className='text-2xl font-bold'>
+                <div className='w-[450px] h-auto bg-neutral-100 shadow-lg rounded p-5'>
+                    <div className='text-3xl font-bold'>
                         Welcome Back
                     </div>
-                    <div className='text-sm  pt-2 text-neutral-400'>
+                    <div className='text-lg  pt-2 text-neutral-400'>
                         Please enter your details
                     </div>
 
@@ -65,7 +65,7 @@ const Login = () => {
                         <input type="text" className='outline-none w-full border-2 border-neutral-200 text-md p-2 rounded shadow-sm/5'
                         value={password}
                         onChange={ (e) => { setPassword(e.target.value); } }/>
-                        <button className='w-full text-center bg-purple-800 my-4 py-2 rounded text-white hover:bg-purple-700 cursor-pointer'>
+                        <button className='w-full text-center bg-[#ffa311] my-4 py-2 rounded text-black hover:bg-[#fab752] cursor-pointer' >
                             Sign in
                         </button>
                     </form>
